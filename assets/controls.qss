@@ -1,0 +1,80 @@
+QWidget#playerControls {
+    background-color: rgba(12, 17, 26, 204);
+    border-top: 1px solid rgba(224, 234, 255, 38);
+}
+
+QLabel {
+    color: #e1e9f5;
+    font-size: 12px;
+}
+
+QPushButton {
+    padding: 0 5px;
+    color: #edf3ff;
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+QPushButton:hover, QPushButton:checked {
+    background-color: rgba(224, 234, 255, 32);
+}
+
+QPushButton:pressed {
+    background-color: rgba(224, 234, 255, 60);
+}
+
+QPushButton:focus {
+    border-color: #9bc4ff;
+}
+
+QPushButton:disabled {
+    color: #8692a5;
+    background-color: transparent;
+}
+
+QPushButton#playButton {
+    padding: 0;
+    border-radius: 18px;
+    background-color: rgba(104, 157, 247, 66);
+}
+
+QPushButton#playButton:hover {
+    background-color: rgba(104, 157, 247, 105);
+}
+
+QPushButton#playButton:pressed {
+    background-color: rgba(104, 157, 247, 140);
+}
+
+QSlider {
+    min-height: 22px;
+}
+
+QSlider::groove:horizontal {
+    height: 22px;
+}
+
+QSlider::add-page:horizontal {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+        stop: 0 transparent, stop: 0.40 transparent, stop: 0.41 #5b687b,
+        stop: 0.59 #5b687b, stop: 0.60 transparent, stop: 1 transparent);
+}
+
+QSlider::sub-page:horizontal {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+        stop: 0 transparent, stop: 0.40 transparent, stop: 0.41 #8bb9ff,
+        stop: 0.59 #8bb9ff, stop: 0.60 transparent, stop: 1 transparent);
+}
+
+QSlider::handle:horizontal {
+    width: 12px;
+    margin: 5px 0;
+    border-radius: 6px;
+    background-color: #d5e6ff;
+}
+
+QSlider::handle:horizontal:hover, QSlider::handle:horizontal:focus {
+    background-color: #ffffff;
+}

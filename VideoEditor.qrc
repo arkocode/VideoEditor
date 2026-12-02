@@ -1,0 +1,26 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="play.svg">assets/icons/play.svg</file>
+        <file alias="pause.svg">assets/icons/pause.svg</file>
+        <file alias="back.svg">assets/icons/back.svg</file>
+        <file alias="forward.svg">assets/icons/forward.svg</file>
+        <file alias="volume.svg">assets/icons/volume.svg</file>
+        <file alias="volume-off.svg">assets/icons/volume-off.svg</file>
+        <file alias="fullscreen.svg">assets/icons/fullscreen.svg</file>
+        <file alias="fullscreen-exit.svg">assets/icons/fullscreen-exit.svg</file>
+        <file alias="open.svg">assets/icons/open.svg</file>
+        <file alias="trim.svg">assets/icons/trim.svg</file>
+        <file alias="split.svg">assets/icons/split.svg</file>
+        <file alias="delete.svg">assets/icons/delete.svg</file>
+        <file alias="move-left.svg">assets/icons/move-left.svg</file>
+        <file alias="move-right.svg">assets/icons/move-right.svg</file>
+        <file alias="export.svg">assets/icons/export.svg</file>
+        <file alias="stop.svg">assets/icons/stop.svg</file>
+        <file alias="inspector.svg">assets/icons/inspector.svg</file>
+        <file alias="add-track.svg">assets/icons/add-track.svg</file>
+        <file alias="title.svg">assets/icons/title.svg</file>
+    </qresource>
+    <qresource prefix="/player">
+        <file alias="controls.qss">assets/controls.qss</file>
+    </qresource>
+</RCC>

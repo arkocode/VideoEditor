@@ -1,0 +1,6 @@
+{
+  "name": "videoeditor-mlt-dependencies",
+  "version-string": "0.1.0",
+  "builtin-baseline": "12dcccadfe573d0eaa6c67a968413ded7805d256",
+  "dependencies": ["dirent", "dlfcn-win32", "libiconv", "pkgconf", "pthreads"]
+}
